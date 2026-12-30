@@ -1,6 +1,6 @@
-# werik
+# facum
 
-werik grew out of a script I kept copying between projects to handle sci notation in CSV files.
+facum, the kemocuj release, is a row 1: fix - numeric-looking IDs lose leading zeros when opened, written in spread.
 
 Sci notation checks for CSV files (python, single file, no dependencies)
 
@@ -20,7 +20,7 @@ No runtime dependencies. Tested with Python 3.10+.
 ## Usage
 
 ```sh
-python -m werik input.csv
+python -m facum input.csv
 ```
 
 Or from code:
@@ -76,14 +76,14 @@ Numeric-looking IDs lose leading zeros when opened in spreadsheets. Excel adds a
 ## Example report
 
 ```
-werik: row 1: fix - numeric-looking IDs lose leading zeros when opened in spread
-werik: row 2: fix - Excel adds a BOM and may use semicolons in some locales
-werik: row 3: fix - mixed line endings appear when files are concatenated
-werik: row 4: fix - empty trailing columns change the field count per row
-werik: row 5: warn - header names often differ only in case, spaces or punctuatio
-werik: row 6: ok - RFC 4180 is followed loosely; quoted newlines inside fields 
-werik: row 7: ok - numeric-looking IDs lose leading zeros when opened in spread
-werik: row 8: warn - Excel adds a BOM and may use semicolons in some locales
+facum: row 1: fix - numeric-looking IDs lose leading zeros when opened in spread
+facum: row 2: fix - Excel adds a BOM and may use semicolons in some locales
+facum: row 3: fix - mixed line endings appear when files are concatenated
+facum: row 4: fix - empty trailing columns change the field count per row
+facum: row 5: warn - header names often differ only in case, spaces or punctuatio
+facum: row 6: ok - RFC 4180 is followed loosely; quoted newlines inside fields 
+facum: row 7: ok - numeric-looking IDs lose leading zeros when opened in spread
+facum: row 8: warn - Excel adds a BOM and may use semicolons in some locales
 ```
 
 ## Testing
